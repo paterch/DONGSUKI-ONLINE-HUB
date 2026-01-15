@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DONGSUKI | Programming Hub</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 100px 20px;
+      text-align: center;
+      background: radial-gradient(circle at top, #020617, #020617);
+      border-bottom: 1px solid #1e293b;
+    }
+
+    header h1 {
+      font-size: 46px;
+      color: #38bdf8;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 18px;
+      font-size: 18px;
+      color: #cbd5f5;
+      max-width: 820px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 14px 34px;
+      background: #38bdf8;
+      color: #020617;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 90px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #38bdf8;
+      margin-bottom: 14px;
+      font-size: 34px;
+    }
+
+    .section-desc {
+      text-align: center;
+      color: #94a3b8;
+      max-width: 850px;
+      margin: 0 auto 55px;
+      font-size: 16px;
+    }
+
+    .video-wrapper {
+      max-width: 900px;
+      margin: 0 auto;
+      position: relative;
+      padding-top: 56.25%;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid #1e293b;
+      box-shadow: 0 0 40px rgba(56,189,248,0.15);
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 30px;
+      border-radius: 16px;
+      border: 1px solid #1e293b;
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      border-color: #38bdf8;
+    }
+
+    .card h3 {
+      color: #38bdf8;
+      margin-bottom: 8px;
+      font-size: 20px;
+    }
+
+    .card span {
+      display: block;
+      font-size: 13px;
+      color: #64748b;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 40px;
+      border-top: 1px solid #1e293b;
+      font-size: 14px;
+      color: #38bdf8;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header>
+  <h1>💻 PROGRAMMING HUB</h1>
+  <p>
+    The learning and development division of DONGSUKI.  
+    A community for students, beginners, and tech enthusiasts
+    to learn coding, logic, and automation together.
+  </p>
+
+  <a href="index.html" class="btn">← Back to Home</a>
+</header>
+
+<!-- OVERVIEW -->
+<section>
+  <h2>Programming Hub Overview</h2>
+  <p class="section-desc">
+    DONGSUKI Programming Hub is an educational community
+    focused on learning programming fundamentals,
+    real-world coding skills, automation, and digital systems.
+  </p>
+</section>
+
+<!-- VIDEO -->
+<section>
+  <h2>Learning Environment</h2>
+  <p class="section-desc">
+    See how our programming community learns, builds,
+    experiments, and grows together through real projects.
+  </p>
+
+  <div class="video-wrapper">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/K7hU_z9X4Kk?rel=0"
+      title="DONGSUKI Programming Hub"
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <h2>What You Will Learn</h2>
+  <p class="section-desc">
+    Structured learning paths designed for beginners
+    up to intermediate developers.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>🌐 Web Development</h3>
+      <span>HTML • CSS • JavaScript</span>
+      <p>
+        Learn how to build modern websites from scratch,
+        including layouts, interactivity, and responsiveness.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🤖 Bot & Automation</h3>
+      <span>Scripts & Tools</span>
+      <p>
+        Create bots, automation scripts, webhooks,
+        and simple systems for real use cases.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🧠 Programming Logic</h3>
+      <span>Problem Solving</span>
+      <p>
+        Understand variables, conditions, loops,
+        functions, and core programming logic.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>📦 Mini Projects</h3>
+      <span>Practice Based</span>
+      <p>
+        Hands-on projects to strengthen understanding
+        and build a real coding portfolio.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🛠 Tools & Workflow</h3>
+      <span>Developer Setup</span>
+      <p>
+        Learn about code editors, GitHub,
+        deployment, and developer best practices.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🌍 Beginner-Friendly Community</h3>
+      <span>Students & Learners</span>
+      <p>
+        Safe space for students and beginners
+        to ask questions and grow together.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <h2>Start Learning Programming</h2>
+  <p class="section-desc">
+    Join the DONGSUKI Programming Hub and begin your coding journey today.
+  </p>
+
+  <div style="text-align:center;">
+    <a href="https://chat.whatsapp.com/GYjG0PEutoSIYPr0Ny488t" class="btn">
+      Join Learning Community
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2024 DONGSUKI HUB — Programming Division  
+  <br>All rights reserved.
+</footer>
+
+</body>
+</html>

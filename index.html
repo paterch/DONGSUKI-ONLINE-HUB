@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DONGSUKI HUB</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #020617, #000);
+  color: #e5e7eb;
+  overflow-x: hidden;
+}
+
+/* ===== NEON ANIMATION ===== */
+@keyframes neonPulse {
+  0% { box-shadow: 0 0 10px #38bdf8; }
+  50% { box-shadow: 0 0 35px #38bdf8; }
+  100% { box-shadow: 0 0 10px #38bdf8; }
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  backdrop-filter: blur(14px);
+  background: rgba(2,6,23,.75);
+  border-bottom: 1px solid #1e293b;
+}
+
+.navbar .nav-wrap {
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  color: #38bdf8;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  color: #cbd5f5;
+  text-decoration: none;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* ===== HERO ===== */
+.hero {
+  padding: 130px 20px 100px;
+  text-align: center;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 52px;
+  color: #38bdf8;
+  text-shadow: 0 0 20px rgba(56,189,248,.6);
+}
+
+.hero p {
+  margin-top: 16px;
+  color: #94a3b8;
+  max-width: 700px;
+  margin-inline: auto;
+}
+
+.hero-btn {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 16px 36px;
+  background: #020617;
+  color: #38bdf8;
+  border-radius: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  border: 1px solid #38bdf8;
+  animation: neonPulse 2.5s infinite;
+}
+
+.hero-btn:hover {
+  background: #38bdf8;
+  color: #020617;
+}
+
+/* ===== MAIN HUB ===== */
+.main-hub {
+  padding: 100px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.main-hub h2 {
+  text-align: center;
+  font-size: 42px;
+  color: #38bdf8;
+}
+
+.section-desc {
+  text-align: center;
+  color: #94a3b8;
+  margin: 18px auto 70px;
+  max-width: 720px;
+}
+
+/* ===== GRID ===== */
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+}
+
+/* ===== CARD ===== */
+.hub-card {
+  position: relative;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 20px;
+  padding: 40px 32px;
+  text-decoration: none;
+  overflow: hidden;
+  transition: all .45s ease;
+}
+
+.hub-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(56,189,248,.22), transparent 60%);
+  opacity: 0;
+  transition: .4s;
+}
+
+.hub-card:hover::before {
+  opacity: 1;
+}
+
+.hub-card:hover {
+  transform: translateY(-16px) scale(1.03);
+  border-color: #38bdf8;
+  box-shadow: 0 30px 70px rgba(56,189,248,.25);
+}
+
+.hub-card h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #f8fafc;
+}
+
+.hub-card p {
+  font-size: 14px;
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+.hub-tag {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  font-size: 11px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(56,189,248,.18);
+  color: #38bdf8;
+  border: 1px solid rgba(56,189,248,.5);
+  font-weight: bold;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 38px;
+  color: #38bdf8;
+}
+
+.contact p {
+  margin: 16px auto 36px;
+  color: #94a3b8;
+}
+
+.contact-btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 14px 30px;
+  border-radius: 12px;
+  background: #020617;
+  color: #38bdf8;
+  text-decoration: none;
+  border: 1px solid #38bdf8;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.contact-btn:hover {
+  background: #38bdf8;
+  color: #020617;
+  box-shadow: 0 0 25px rgba(56,189,248,.6);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  padding: 30px;
+  text-align: center;
+  font-size: 13px;
+  color: #64748b;
+  border-top: 1px solid #1e293b;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-wrap">
+    <div class="nav-logo">DONGSUKI</div>
+    <div class="nav-links">
+      <a href="#hub">Hub</a>
+      <a href="gamehub.html">Game</a>
+      <a href="programing.html">Programming</a>
+      <a href="tools.html">Tools</a>
+      <a href="joki.html">Joki</a>
+      <a href="boosting.html">Boosting</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>DONGSUKI HUB</h1>
+  <p>Gaming • Programming • Tools • Joki • Boosting — all in one ecosystem</p>
+  <a href="https://chat.whatsapp.com/GYjG0PEutoSIYPr0Ny488t" class="hero-btn">
+    Join Community
+  </a>
+</section>
+
+<!-- MAIN HUB -->
+<section class="main-hub" id="hub">
+  <h2>Main Hub</h2>
+  <p class="section-desc">Choose your destination inside DONGSUKI ecosystem</p>
+
+  <div class="hub-grid">
+    <a href="gamehub.html" class="hub-card">
+      <span class="hub-tag">Gaming</span>
+      <h3> Game Hub</h3>
+      <p>Gaming community, RP server, buy & sell, UCP.</p>
+    </a>
+
+    <a href="programing.html" class="hub-card">
+      <span class="hub-tag">Coding</span>
+      <h3> Programming Hub</h3>
+      <p>Learn coding, automation, scripts, and tools.</p>
+    </a>
+
+    <a href="tools.html" class="hub-card">
+      <span class="hub-tag">Setup</span>
+      <h3> Tools & Devices</h3>
+      <p>Recommended software, devices & utilities.</p>
+    </a>
+
+    <a href="joki.html" class="hub-card">
+      <span class="hub-tag">Service</span>
+      <h3> Joki Service</h3>
+      <p>Rank boost, grinding, mission clear.</p>
+    </a>
+
+    <a href="boosting.html" class="hub-card">
+      <span class="hub-tag">Boost</span>
+      <h3> Boosting Service</h3>
+      <p>Followers, likes, views & engagement.</p>
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <h2>Contact & Order</h2>
+  <p>For order, partnership, or support</p>
+  <a href="https://wa.me/6283172036298" class="contact-btn">Owner</a>
+  <a href="https://wa.me/6287857367351" class="contact-btn">Admin</a>
+  <a href="https://wa.me/6283844777683" class="contact-btn">Boosting Admin</a>
+</section>
+
+<footer>
+  © 2024 DONGSUKI HUB — Gaming & Programming Community
+</footer>
+
+</body>
+</html>
